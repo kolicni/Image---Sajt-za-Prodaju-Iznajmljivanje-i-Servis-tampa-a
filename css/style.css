@@ -1,0 +1,521 @@
+    /* Custom CSS za hero carousel */
+    .hero-carousel-section .carousel-item {
+        height: 60vh; 
+        background-color: #777; 
+        overflow: hidden;
+    }
+
+    .hero-carousel-section .carousel-item img {
+        min-height: 100%;
+        object-fit: cover; /* Osigurava da slika pokrije ceo prostor bez izobličenja */
+    }
+
+    .hero-carousel-section .carousel-caption {
+        position: absolute; /* Postavi caption apsolutno unutar itema */
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding-bottom: 5rem; /* Podesi padding da ne preklapa indikatore */
+        display: flex; 
+        flex-direction: column; 
+        align-items: center; 
+        justify-content: center; 
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Mala senka za bolju čitljivost teksta */
+    }
+
+    .hero-carousel-section .carousel-caption h2 {
+        font-weight: 50;
+    }
+
+    .hero-carousel-section .carousel-caption p {
+        max-width: 800px; /* Ograniči širinu teksta da ne bude preširok na velikim ekranima */
+        margin-bottom: 2rem;
+    }
+
+    /* Stil za dugmad */
+    .hero-carousel-section .carousel-caption .btn {
+        padding: 12px 30px;
+        border-radius: 5px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .hero-carousel-section .carousel-caption .btn-primary {
+        background-color: #007bff; 
+        border-color: #007bff;
+    }
+
+    .hero-carousel-section .carousel-caption .btn-outline-light {
+        border-color: #fff;
+        color: #fff;
+    }
+
+    .hero-carousel-section .carousel-caption .btn-outline-light:hover {
+        background-color: #fff;
+        color: #007bff;
+    }
+
+    /* Stil za indikatore */
+    .hero-carousel-section .carousel-indicators button {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.5); /* Svetlo sive tačkice */
+        margin: 0 5px;
+        border: none;
+        opacity: 1;
+    }
+
+    .hero-carousel-section .carousel-indicators button.active {
+        background-color: #007bff; /* Plava aktivna tačkica */
+        opacity: 1;
+    }
+
+    /* Stil za navigacione strelice */
+    .hero-carousel-section .carousel-control-prev-icon,
+    .hero-carousel-section .carousel-control-next-icon {
+        background-image: none; /* Ukloni podrazumevane strelice */
+        width: 2rem;
+        height: 2rem;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        background-position: center;
+        filter: invert(100%); /* Izbele strelice */
+    }
+
+    .col img{
+        height: 300px;
+        width: 355px;
+    }
+    .aboutus img{
+        height: 150px;
+        width: 355px;
+
+    }
+
+    /* Prodaja */
+
+    /* Stil za liste funkcija u karticama proizvoda */
+.product-features li {
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+}
+
+.product-features li i {
+    width: 20px; /* Daje fiksnu širinu za ikone radi poravnanja */
+    text-align: center;
+}
+
+/* Stil za logotipe brendova */
+.brand-logos img {
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+.brand-logos img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+/* Kraj prodaje */
+
+/* Pocetak servisa */
+
+
+/* Hero sekcija  */
+.hero-section {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    position: relative;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Tamniji overlay za bolju čitljivost teksta */
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Stilovi za kartice usluga */
+.services-offered .card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/* Stilovi za "Zašto Izabrati Nas" sekciju */
+.why-choose-us .why-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+}
+
+.why-choose-us .why-list li i {
+    flex-shrink: 0; /* Sprečava da ikona smanji svoju veličinu */
+    margin-top: 0.2rem;
+}
+
+/* Boje za dugmad u CTA sekciji  */
+.cta-section .btn-warning {
+    background-color: #ffc107; /* Bootstrap yellow */
+    border-color: #ffc107;
+    color: #212529; 
+}
+
+.cta-section .btn-warning:hover {
+    background-color: #e0a800;
+    border-color: #e0a800;
+}
+
+/* Stilovi za "Zašto Izabrati Nas" sekciju */
+.why-choose-us .why-list li {
+    margin-bottom: 1.5rem; /* Razmak između stavki liste */
+}
+
+.why-choose-us .why-item {
+    display: flex; /* Koristimo flexbox za poravnanje */
+    align-items: flex-start; /* Poravnaj elemente na vrhu */
+    gap: 15px; /* Razmak između ikonice/naslova i opisa */
+}
+
+.why-choose-us .why-icon-title {
+    display: flex;
+    align-items: center; /* Vertikalno poravnaj ikonu i tekst naslova */
+    width: 200px; /* Fiksna širina za "Iskustvo i Stručnost:" */
+    flex-shrink: 0; /* Sprečava smanjivanje širine */
+    font-size: 1.1rem; /* Veličina teksta naslova */
+}
+
+.why-choose-us .why-icon-title i {
+    font-size: 2.2em; /* Povećaj ikonu */
+    color: var(--bs-primary);
+    margin-right: 15px; /* Razmak između ikone i teksta naslova */
+    flex-shrink: 0; /* Sprečava smanjivanje ikone */
+}
+
+.why-choose-us .why-description {
+    flex-grow: 1; /* Omogućava opisu da zauzme preostali prostor */
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+/* Prilagodbe za manje  */
+@media (max-width: 768px) {
+    .why-choose-us .why-icon-title {
+        width: 150px; /* Smanji širinu naslova na manjim ekranima */
+    }
+    .why-choose-us .why-icon-title i {
+        font-size: 1.8em;
+    }
+}
+
+@media (max-width: 576px) {
+    .why-choose-us .why-item {
+        flex-direction: column; /* Na malim ekranima, neka bude jedan ispod drugog */
+        align-items: center;
+        text-align: center;
+        gap: 5px;
+    }
+    .why-choose-us .why-icon-title {
+        width: auto; /* Poništi fiksnu širinu */
+        justify-content: center; /* Centriraj ikonu i naslov */
+        margin-bottom: 5px;
+    }
+    .why-choose-us .why-icon-title i {
+        margin-right: 10px;
+    }
+}
+/* Kraj servisa */
+
+/* Stilovi za Hero sekciju galerije */
+.hero-section {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    position: relative;
+    color: #fff; /* Osiguraj da je tekst na hero sekciji beo */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Senka za bolju čitljivost */
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Tamniji overlay za bolju čitljivost teksta */
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Stilovi za kartice galerije */
+.gallery-card {
+    border: none;
+    border-radius: 8px;
+    overflow: hidden; /* Osigurava da se ništa ne preliva iz kartice */
+}
+
+.gallery-card img {
+    height: 250px; /* Fiksna visina za sličice u galeriji */
+    object-fit: cover; /* Osigurava da slika pokrije prostor bez izobličenja */
+    width: 100%;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.gallery-card .card-body {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.gallery-card .card-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    color: #333;
+}
+
+.gallery-card .card-text {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+
+
+
+/* kraj galerije */
+
+/* FAQ Hero Sekcija */
+.hero-section {
+    min-height: 40vh; /* Malo niža hero sekcija za FAQ */
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+    position: relative;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Tamniji overlay */
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Stilovi za FAQ Akordion */
+.faq-accordion .accordion-item {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.faq-accordion .accordion-button {
+    background-color: #f8f9fa;
+    color: #333;
+    font-weight: 600;
+    font-size: 1.15rem;
+    padding: 18px 25px;
+    border: none;
+    text-align: left;
+    transition: background-color 0.3s ease;
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    color: var(--bs-primary);
+    background-color: #e9ecef;
+    box-shadow: none;
+}
+
+.faq-accordion .accordion-button:focus {
+    box-shadow: none;
+    border-color: transparent;
+}
+
+.faq-accordion .accordion-body {
+    padding: 20px 25px;
+    background-color: #fff;
+    line-height: 1.6;
+    color: #555;
+}
+/* kraj faq*/
+
+
+/* pocetark tonera*/
+
+
+
+        .toner-category-card img {
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+        }
+
+        .usp-section .icon-box {
+            font-size: 3rem;
+            color: var(--bs-primary);
+            margin-bottom: 15px;
+        }
+        /*kraj tonera*/
+
+
+/* pocetak stampe */
+.bg-primary.press {
+            background-size: cover;
+            color: white;
+            padding: 8rem 0;
+            text-align: center;
+        }
+
+        .news-item {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 1.5rem;
+        }
+        .news-item:last-child {
+            border-bottom: none;
+        }
+        .news-item h3 {
+            color: #007bff;
+        }
+        .news-item .date {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+
+        .testimonial-card {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            height: 100%; /* Osigurava da su kartice iste visine */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .testimonial-card .quote-icon {
+            font-size: 2.5rem;
+            color: #007bff;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-card .customer-name {
+            font-weight: 600;
+            margin-top: 1rem;
+            color: #343a40;
+        }
+
+        .download-item {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+        }
+
+        .download-item .file-info h5 {
+            margin-bottom: 0.25rem;
+            color: #333;
+        }
+
+        .download-item .file-info p {
+            font-size: 0.9rem;
+            color: #6c757d;
+            margin-bottom: 0;
+        }
+
+        .download-item .file-icon {
+            font-size: 2.5rem;
+            color: #007bff;
+            margin-right: 1.5rem;
+        }
+
+        .download-item .btn {
+            white-space: nowrap; /* Sprečava prelamanje teksta dugmeta */
+        }
+/* kraj stampe i medija*/
+/*kontakt*/
+.bg-primary {
+            background-size: cover;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .contact-info .icon {
+            font-size: 2.5rem;
+            color: #007bff; 
+            margin-bottom: 15px;
+        }
+
+        .contact-info h5 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .contact-info p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .google-map {
+            height: 450px; /* Visina mape */
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden; /* Osigurava da mapa prati border-radius */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form .form-control {
+            border-radius: 5px;
+            padding: 10px 15px;
+        }
+
+        .contact-form textarea {
+            min-height: 150px;
+        }
+
+        .working-hours ul {
+            list-style: none;
+            padding: 0;
+        }
+        .working-hours li {
+            padding: 5px 0;
+            border-bottom: 1px dashed #eee;
+        }
+        .working-hours li:last-child {
+            border-bottom: none;
+        }
+/* kraj kontakta */        
